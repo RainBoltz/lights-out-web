@@ -1,1 +1,1 @@
-36fea9b0 atlas_scale=0.5
+42c5f7d6 atlas_scale=0.5
